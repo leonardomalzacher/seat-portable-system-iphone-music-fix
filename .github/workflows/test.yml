@@ -1,0 +1,27 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.9'
+      - run: pip install unicorn
+      - run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi
+      - run: python -m unittest discover -s tests -v
+      - run: python patch/verify_asm.py
+      - run: python experimental/a2dpguard/build.py
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install unicorn
+      - run: python -m unittest discover -s tests -v
+      - run: powershell -NoProfile -ExecutionPolicy Bypass -File tests\test_fix.ps1

@@ -1,0 +1,21 @@
+{
+  "name": "7.16.8-build-314",
+  "file_version": "7.16.8 (build-314)",
+  "status": "field-tested",
+  "notes": "SEAT Portable System, unit software 7.16.9 build 314. One unit, one iPhone, daily use since December 2026.",
+  "sha256_original": "5BB92B9A303149B4EA2183CAAC761B6E92894F88A591528C4F07D2A830FBA5D0",
+  "sha256_patched": "BF6AD983F346EFD50162E6369926F7618B7337DC18F2790F16A7A32F2D16371D",
+  "image_base": "0x10000",
+  "function_va": "0x19c2a8",
+  "hook_va": "0x19c698",
+  "hook_word": "0xe59d3038",
+  "cave_va": "0x26b120",
+  "connect_handler_va": "0x4cdf0",
+  "f_new": "0x77540",
+  "f_ctor": "0x16e044",
+  "f_addref": "0x91048",
+  "f_post": "0x1664b8",
+  "vt_job": "0x28002c",
+  "g_queue": "0x31cc18",
+  "a2dp_flag_sp": 5
+}

@@ -1,0 +1,21 @@
+# never commit Garmin files, backups or logs
+backup/
+work/
+out/
+build/
+*.exe
+*.dll
+*.elf
+*.log
+BTCorelog*
+BTlogBin*
+NgBTLog*
+BT_debug/
+_MNSettings/
+BTEnv.txt
+CallLog.txt
+version.xml
+reconnect.dat
+GD*.dat
+autorunce*
+__pycache__/
